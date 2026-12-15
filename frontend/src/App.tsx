@@ -26,8 +26,9 @@ export const App: React.FC = () => {
           <Route path="settings" element={<SettingsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
-      </Routes>
-    </BrowserRouter>
+     </Routes>
+<AIChatbot />
+</BrowserRouter>
   );
 };
 
