@@ -9,6 +9,7 @@ import { CamerasPage } from './pages/CamerasPage';
 import { AnalyticsPage } from './pages/AnalyticsPage';
 import { AdminPage } from './pages/AdminPage';
 import { SettingsPage } from './pages/SettingsPage';
+import { AIChatbot } from './components/AIChatbot';
 
 export const App: React.FC = () => {
   return (
